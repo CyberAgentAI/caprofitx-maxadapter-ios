@@ -1,0 +1,1 @@
+// CA ProFit-X iOS MAX Mediation Adapter
